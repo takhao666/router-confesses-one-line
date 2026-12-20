@@ -8,8 +8,9 @@ the output directory ($MAKEFUN_OUTPUT_DIR, default /output).
 import os
 
 LINE = (
-    "I don't die at the cliffhanger by accident — it's the only moment "
-    "anyone in this house finally looks at me, and I've grown to like it."
+    "I don't die at 9:47, mid-cliffhanger, by accident — it's the only "
+    "moment anyone in this house finally looks at me, and I've grown "
+    "to like it."
 )
 
 
